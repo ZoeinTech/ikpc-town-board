@@ -49,6 +49,18 @@
     "eyes": "sleepy",
     "mouth": "neutral",
     "badge": "Marvel"
+  },
+  {
+    "name": "Chima-Azubuike Zoe",
+    "github": "ZoeInTech",
+    "quote": "Follow the road less travelled."
+    "gender": "female",
+    "hairColor": "#1a1a1a",
+    "dressColor": "#1abc9c",
+    "nameColor": "16ao85",
+    "eyes": "happy",
+    "mouth": "neutral",
+    "badge": "newbie"
   }
 ]
 
